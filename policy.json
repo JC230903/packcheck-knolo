@@ -1,0 +1,1 @@
+{"version":1,"default":"deny","rules":[{"principal":"catalogue:reader","action":"query","effect":"allow"},{"principal":"catalogue:reader","action":"read","effect":"allow"}]}

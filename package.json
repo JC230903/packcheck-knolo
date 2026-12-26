@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/core": "6.2.7"
+  },
+  "name": "packcheck-knolo",
+  "license": "Apache-2.0",
+  "private": true,
+  "scripts": {
+    "test": "node demo.mjs"
+  }
+}
